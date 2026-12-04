@@ -171,6 +171,7 @@ A proposal to standardize on using an /llms.txt file to provide information to h
 - [Epoch AI - Notable AI Models](https://epoch.ai/data/notable-ai-models)
 - [Chatbot Arena Leaderboard](https://lmarena.ai/?leaderboard)
 - [WebDev Arena Leaderboard](https://web.lmarena.ai/leaderboard)
+- [StudyArena - Model rankings based on blind comparisons of answers to study questions](https://studyarena.com)
 - [General Reasoning Leaderboard](https://gr.inc/leaderboard/)
 - [Epoch AI - AI Benchmarking Hub](https://epoch.ai/data/ai-benchmarking-dashboard)
 - [Epoch AI - Large Scale AI Models](https://epoch.ai/data/large-scale-ai-models)
