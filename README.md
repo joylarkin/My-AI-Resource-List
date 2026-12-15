@@ -18,11 +18,13 @@ A proposal to standardize on using an /llms.txt file to provide information to h
 - [Confs.tech - Data/AI](https://confs.tech/?online=hybrid&topics=data)
 - [Conference Locate - Global Artificial Intelligence Events](https://www.clocate.com/conferences-on+artificial-intelligence-ai/c3UtMTQ4/)
 - [AgentConfs - AI & Agent Engineering Conferences, Worldwide](https://agentconfs.com)
+- [Confs.ai - Curated AI Conferences, Meetups & Side Events (33 Cities)](https://confs.ai/events/ai)
 
 
 ## AI Event Calendars By Locale
 - [lu.ma - Discover](https://lu.ma/discover)
 - [Generative AI San Francisco and Bay Area](https://lu.ma/genai-sf)
+- [Confs.ai - San Francisco AI Events](https://confs.ai/events/ai/sf)
 - [Meetup - Artificial Intelligence](https://www.meetup.com/find/?source=EVENTS&keywords=artificial%20intelligence&location=us--ca--San%20Francisco)
 - [Eventbrite - Artificial Intelligence](https://www.eventbrite.com/d/ca--san-francisco/artificial-intelligence/)
 
