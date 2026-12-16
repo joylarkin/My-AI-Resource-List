@@ -53,7 +53,8 @@ A proposal to standardize on using an /llms.txt file to provide information to h
 
 
 ## AI Forecasts
-- [AI 2027](https://ai-2027.com/research)
+- [AI 2027 Tracker](https://ai2027tracker.com)
+- [AI 2027 Research](https://ai-2027.com/research)
 - [Europe 2031](https://europe2031.ai/)
 
 
@@ -142,6 +143,10 @@ A proposal to standardize on using an /llms.txt file to provide information to h
 - [International AI Safety Report](https://internationalaisafetyreport.org/)
 - [Alignment Forum](https://www.alignmentforum.org/)
 - [arXiv cs.AI](https://arxiv.org/list/cs.AI/recent)
+
+
+## AI Agent Reporting
+- [AI Agent Swarm Hotline](https://swarmhotline.org/report)
 
 
 ## AI Models
