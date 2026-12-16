@@ -218,6 +218,7 @@ A proposal to standardize on using an /llms.txt file to provide information to h
 - [firecrawl.dev - Power your AI apps with clean data crawled from any website](https://www.firecrawl.dev/)
 - [nibzard / Awesome Agentic Patterns](https://agentic-patterns.com/)
 - [modelcontextprotocol / Ecosystem Vision](https://github.com/modelcontextprotocol/registry/blob/main/docs/explanations/ecosystem-vision.md)
+- [Health Vietnam - Free clinical/nutrition calculators (41 web, 37 via MCP/API), 5 Agent Skills, and zero-auth Remote MCP across 15 languages (informational only, CC BY 4.0)](https://github.com/healthvietnam/healthvietnam.com)
 
 
 ## Incredibly Cool AI Projects
